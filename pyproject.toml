@@ -1,0 +1,12 @@
+[project]
+name = "meps-catastrophic-modeling"
+version = "0.1.0"
+description = "Predict catastrophic out-of-pocket healthcare spending using MEPS household data (2017-2023)"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "joblib",
+]
